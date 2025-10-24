@@ -1,6 +1,6 @@
 # 🧩 Data Chef — Clean & Cook Your Dataset
 
-### 📅 Project Duration: October 1 – October 13, 2025  
+### 📅 Project Duration: October 13 – October 15, 2025  
 **Author:** Dhanush Kumar Karuppasamy  
 **Platform:** Windows 10 + VS Code + Jupyter Notebook  
 **Status:** ✅ Completed  
