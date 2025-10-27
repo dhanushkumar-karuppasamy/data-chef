@@ -57,30 +57,6 @@ To learn and practice data cleaning, transformation, and exploratory data analys
 
 ---
 
-## 📂 Project Structure
-
-DataChef/
-│
-├── data/
-│ └── raw_dataset.csv
-│
-├── notebooks/
-│ └── eda.ipynb
-│
-├── scripts/
-│ └── data_cleaning_pipeline.py
-│
-├── outputs/
-│ ├── cleaned_dataset.csv
-│ └── eda_report.html
-│
-├── README.md
-└── requirements.txt
-
-
-
----
-
 ## 📘 How It Works
 
 1. **Load the dataset**
